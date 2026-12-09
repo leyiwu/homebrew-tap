@@ -1,6 +1,6 @@
 cask "close-in-mission-control" do
-  version "0.1.8"
-  sha256 "4e7a5fa25d58801d7c4c62f563bd285dc2ed5d25365920865da2a1757d07fdd6"
+  version "0.1.9"
+  sha256 "ae50fda4aae0a9eee0dcd9a6d6f9cbc4c976fef609094f2a31eb7eb2019df681"
 
   url "https://github.com/leyiwu/close-in-mission-control/releases/download/v#{version}/Close-in-Mission-Control-#{version}.zip"
   name "Close in Mission Control"
