@@ -1,10 +1,10 @@
 cask "key-editor" do
-  version "0.1.0"
-  sha256 "18140d3519fae80d46386529b934dec11cdfc5e0bd39f69b3f724d34165cba09"
+  version "0.2.0"
+  sha256 "dbd31be78085f0ec3533aa185386b55fdeafbcff34c6788118480cae964f585c"
 
   url "https://github.com/leyiwu/key-editor/releases/download/v#{version}/Key-Editor-#{version}.zip"
   name "Key Editor"
-  desc "Switches between Chinese and English when Shift is tapped on its own"
+  desc "Switches between English and a second language when Shift is tapped on its own"
   homepage "https://github.com/leyiwu/key-editor"
 
   depends_on macos: :sonoma
