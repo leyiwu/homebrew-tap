@@ -1,6 +1,6 @@
 cask "key-editor" do
-  version "0.2.0"
-  sha256 "dbd31be78085f0ec3533aa185386b55fdeafbcff34c6788118480cae964f585c"
+  version "0.2.1"
+  sha256 "85f7edb24358e167ce8ac8aa7c02f962256ee4e0f61438722ff353bae9d43dc2"
 
   url "https://github.com/leyiwu/key-editor/releases/download/v#{version}/Key-Editor-#{version}.zip"
   name "Key Editor"
